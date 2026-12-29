@@ -1,0 +1,5 @@
+*.local.json
+postman-cli-reports/
+newman/
+linky a credentials.txt
+osnova.txt
